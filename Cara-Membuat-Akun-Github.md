@@ -8,7 +8,7 @@
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_1.jpg)
 
-3. Isi username, email dan password yang sesuai
+3. Isi username, email dan password yang sesuai.
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_2.jpg)
 
@@ -28,7 +28,7 @@
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_9.jpg)
 
-8. Pada bagian ini tuliskan ketertarikan atau kesenamgan Anda, jika sudah klik complete setup. misalnya saya tertarik dengan visual studio code
+8. Pada bagian ini tuliskan ketertarikan atau kesenangan Anda, misalnya saya tertarik dengan visual studio code. Jika sudah klik complete setup.
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_7.jpg)
 
