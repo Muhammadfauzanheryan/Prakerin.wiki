@@ -12,7 +12,7 @@ Sebelum melalukan konfigurasi instal terlebih dahulu WinSCP untuk melakukan peng
 
 ![Screenshot_1](https://user-images.githubusercontent.com/78801234/109409736-cece2000-79c7-11eb-9140-5880238b158b.jpg)
 
-4. Buatlah user baru untuk mengkases FTP dengan perintah **adduser [nama user]** , buat password kemudian _enter_ saja pada bagian selanjutnya , kemudian tulis _y_.
+4. Buatlah user baru untuk mengkases FTP dengan perintah **adduser [nama user]** , buat password nya kemudian _enter_ saja pada bagian selanjutnya , kemudian tulis _y_.
 
 ![Screenshot_2](https://user-images.githubusercontent.com/78801234/109409738-d097e380-79c7-11eb-9cf6-ced162e56b41.jpg)
 
@@ -42,15 +42,15 @@ Sebelum melalukan konfigurasi instal terlebih dahulu WinSCP untuk melakukan peng
 
 ### Pengujian
 
-11. Buka WinSCP yang sudah diinstall . Login dengan memasukan _ip address_ pada bagian hostname. Masukkan _username_ dan _password_ yang tadi telah dibuat.
+11. Buka WinSCP yang sudah diinstall. Login dengan memasukan _ip address_ pada bagian hostname. Masukkan _username_ dan _password_ yang tadi telah dibuat.
 
 ![Screenshot_10](https://user-images.githubusercontent.com/78801234/109437284-ae997200-7a56-11eb-9835-644edfae6bd5.jpg)
 
-12. Transfer file dari file manager kita ke FTP server dengan cara mendrag file nya.
+12. Transfer file dari file manager kita ke FTP server dengan cara men-drag file nya.
 
 ![Screenshot_11](https://user-images.githubusercontent.com/78801234/109409751-d55c9780-79c7-11eb-96c8-d37b154b9ff8.jpg)
 
-Klik ok untuk men transfer filenya.
+Klik ok untuk mentransfer filenya.
 
 ![Screenshot_12](https://user-images.githubusercontent.com/78801234/109409752-d5f52e00-79c7-11eb-97b2-fb56f83abd8d.jpg)
 
