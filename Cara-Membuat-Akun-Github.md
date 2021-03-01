@@ -40,11 +40,11 @@
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_10.jpg)
 
-11. Selanjutnya Anda dapat membuat repositori baru dengan meng-klik create a repository, ini sebagai permulaan dalam menggunakan Github. Jika tidak memilih skip this for now.
+11. Selanjutnya Anda dapat membuat repositori baru dengan meng-klik create a repository, ini sebagai permulaan dalam menggunakan Github. Jika tidak pilih skip this for now.
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_11.jpg)
 
-12. Buat repositori sesuai nama yang diinginkan dan pilih sbagai private atau public.
+12. Buat repositori sesuai nama yang diinginkan dan pilih sebagai private atau public.
 
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/blob/main/Screenshot_12.jpg)
 
