@@ -5,7 +5,7 @@ Dalam jaringan komputer, terdapat istilah server dan client. DHCP server adalah 
 Itulah penjelasan mengenai DHCP server , berikut ini langkah-langkah konfigurasi DHCP server
 
 ### Langkah-Langkah Konfigurasi
-1. Pertama persiapkan dulu repositori nya pada **nano /etc/apt/sources.list**. Jika sudah save dengan tekan **ctrl+x **lalu klik **y** lalu **enter**.
+1. Pertama persiapkan dulu repositori nya pada **nano /etc/apt/sources.list**. Jika sudah save dengan tekan **ctrl+x** lalu klik **y** lalu **enter**.
 
 ![Screenshot_1](https://user-images.githubusercontent.com/78801234/109377701-9f53e080-78ff-11eb-94fb-a528452abdbc.jpg)
 
@@ -19,11 +19,11 @@ Itulah penjelasan mengenai DHCP server , berikut ini langkah-langkah konfigurasi
 
 ![Screenshot_4](https://user-images.githubusercontent.com/78801234/109377705-a1b63a80-78ff-11eb-95d0-5ceb8a52be13.jpg)
 
-4. Selanjutnya ketik perintah nano /etc/dhcp/dhcpd.conf.  
+4. Selanjutnya buka file dhcpd.conf dengan ketik perintah **nano /etc/dhcp/dhcpd.conf**.  
 
 ![Screenshot_5](https://user-images.githubusercontent.com/78801234/109377706-a24ed100-78ff-11eb-9c74-8a73997a19bf.jpg)  
 
-Edit pada bagian slightly. Hilangkan tanda # dari subnet hingga tanda } dan edit konfigurasi ip dan domain untuk dhcp server yang sesuai.  
+Edit pada bagian slightly. Hilangkan tanda **#** dari subnet hingga tanda **}** dan edit konfigurasi ip dan domain untuk dhcp server yang sesuai.  
 
 ![Screenshot_6](https://user-images.githubusercontent.com/78801234/109377707-a2e76780-78ff-11eb-8913-7fa8618531bf.jpg)
 
