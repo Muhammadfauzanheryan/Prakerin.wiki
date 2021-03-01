@@ -1,6 +1,6 @@
-Domain Name Server atau DNS adalah sebuah sistem yang menghubungkan Uniform Resource Locator (URL) dengan Internet Protocol Address (IP Address). Normalnya, untuk mengakses internet, Anda perlu mengetikkan IP Address sebuah website. Namun dengan DNS Anda hanya perlu mengingat nama domain dan memasukkannya dalam address bar.
+Domain Name Server atau DNS adalah sebuah sistem yang menghubungkan Uniform Resource Locator (URL) dengan Internet Protocol Address (IP Address). Normalnya, untuk mengakses internet, Kita perlu mengetikkan IP Address sebuah website. Namun dengan DNS Kita hanya perlu mengingat nama domain dan memasukkannya dalam address bar.
 
-DNS adalah sistem yang meringkas kegiatan tersebut. DNS akan menerjemahkan domain tersebut ke dalam IP Address yang komputer pahami. Misalkan, Anda ingin mengakses Google. Alih-alih menulis 172.217.0.142 ke dalam address bar, Anda tinggal memasukkan alamat Google.com. Tanpa DNS, Anda harus mengetikkan IP Address secara lengkap ketika ingin mengunjungi sebuah website.
+DNS adalah sistem yang meringkas kegiatan tersebut. DNS akan menerjemahkan domain tersebut ke dalam IP Address yang komputer pahami. Misalkan, Kita ingin mengakses Google. Daripada harus menuliskan 172.217.0.142 ke dalam address bar, Kita hanya tinggal memasukkan alamat Google.com. Tanpa DNS, Kita harus mengetikkan IP Address secara lengkap ketika ingin mengunjungi sebuah website.
 
 ### Langkah-Langkah Konfigurasi
 
@@ -15,7 +15,7 @@ DNS adalah sistem yang meringkas kegiatan tersebut. DNS akan menerjemahkan domai
 
 ![Screenshot_3](https://user-images.githubusercontent.com/78801234/109387759-d9d87000-7935-11eb-889a-26f8451ecd9e.jpg)
 
-4. Masuk ke file hosts dengan perintah **nano /etc/hosts**. Kemudian edit menjadi _ip address dns_ dan _hostname dns_.
+4. Masuk ke file hosts dengan perintah **nano /etc/hosts**. Kemudian edit menjadi _ip address dns_ dan juga _hostname dns_.
 
 ![Screenshot_4](https://user-images.githubusercontent.com/78801234/109387761-da710680-7935-11eb-9e75-f4e74b9c782d.jpg)
 
@@ -27,21 +27,19 @@ DNS adalah sistem yang meringkas kegiatan tersebut. DNS akan menerjemahkan domai
 
 ![Screenshot_6](https://user-images.githubusercontent.com/78801234/109387765-dba23380-7935-11eb-9b16-70da2146f227.jpg)
 
-7. Kemudian copy file _db.127_ dan file _db.local_. Tuliskan perintah **cp db.127 [namafile]** dan **cp db.local [namafile]** ,kemudian ls untuk 
-melihat hasilnya.
+7. Kemudian copy file _db.127_ dan file _db.local_. Tuliskan perintah **cp db.127 [namafile]** dan **cp db.local [namafile]** ,kemudian ls untuk melihat hasilnya.
 
 ![Screenshot_7](https://user-images.githubusercontent.com/78801234/109387766-dc3aca00-7935-11eb-8f07-cef5c1b01d69.jpg)
 
-8. Selanjutnya ketikan **nano named.conf.default.zones.** Ubah 3 oktet ip nya menjadi 3 oktet pertama dari ip dns kita yang ditulis dari belakang ke 
-depan serta ubah menjadi hostname dns kita dan ubah file menjadi file yang telah dicopy.  
+8. Selanjutnya ketikan **nano named.conf.default.zones.** Ubah 3 oktet ip nya menjadi 3 oktet pertama dari ip dns kita yang ditulis dari belakang ke depan serta ubah menjadi hostname dns kita dan ubah file menjadi file yang telah dicopy.  
 
 ![Screenshot_8](https://user-images.githubusercontent.com/78801234/109387768-dcd36080-7935-11eb-839a-9b71fc57ceae.jpg)
 
-9. Tuliskan perintah **nano db.23**. Kemudian ubah _localhost_ menjadi _hostname domain_ dan _angka 1_ merupakan oktet terakhir dari _ip address_ dns.
+9. Tuliskan perintah **nano db.23**. Kemudian ubah _localhost_ menjadi _hostname domain_ dan _angka 1_ merupakan oktet terakhir dari _ip address_ dns saya. 
 
 ![Screenshot_9](https://user-images.githubusercontent.com/78801234/109387769-dcd36080-7935-11eb-8cbf-c90e3495f93b.jpg)
 
-10. Tuliskan **nano db.domain**. Kemudian ubah _localhostnya_ menjadi _domain_ dan _ip_ nya menjadi _ip address dns_.
+10. Tuliskan **nano db.domain**. Kemudian ubah _localhostnya_ menjadi _nama domain_ dan _ip_ nya menjadi _ip address dns_.
 
 ![Screenshot_10](https://user-images.githubusercontent.com/78801234/109387770-dd6bf700-7935-11eb-979d-c9313505d1c6.jpg)
 
@@ -69,6 +67,6 @@ depan serta ubah menjadi hostname dns kita dan ubah file menjadi file yang telah
 
 ![Screenshot_16](https://user-images.githubusercontent.com/78801234/109387777-e066e780-7935-11eb-8568-49b1c86f4b0d.jpg)
 
-16. Coba cek dengan **nslookup [domain name]**. Jika hasil seperti ini maka dns sudah berhasil.
+16. Coba cek lagi dengan **nslookup [domain name]**. Jika hasil seperti ini maka dns sudah berhasil.
 
 ![Screenshot_17](https://user-images.githubusercontent.com/78801234/109387778-e0ff7e00-7935-11eb-92fd-cef829bc18ed.jpg)
