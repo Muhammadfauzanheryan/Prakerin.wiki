@@ -1,5 +1,7 @@
 # Permission ( Hak Akses ) & Kepemilikan
 
+**Chown** merupakan perintah di Linux yang berasal dari singkatan dari change owner (ubah mode). Perintah ini digunakan untuk mengubah kepemilikan pada suatu file atau folder kepada user tertentu. Tujuannya adalah supaya hanya user yang mempunyai file atau folder itu yang bisa membukanya.
+
 **CHMOD** adalah kependekan dari CHange MODe, atau terjemahan bebasnya adalah merubah mode. Mode disini adalah mode akses dari suatu file / direktori di sistem operasi Linux. Chmod berfungsi untuk mengatur hak akses atau permission terhadap suatu file/direktori kepada user, group dan other. Ada tiga jenis hak akses yang biasanya dipakai chmod beserta simbolnya, yaitu:
 
 * r = read
@@ -37,7 +39,7 @@ Atau 7 berasal dari 1+2+4 yang artinya 1 (execute), 2 (write), 4 (read) jadi 7 m
 
 ## Tugas
 
-1. Sebelum melakukan edit permission terdapat beberapa hal yang perlu dilakukakn seperti buat user, grup, folder dan file. Pertama login dulu sebagai super user / root.  
+1. Sebelum melakukan edit permission terdapat beberapa hal yang perlu dilakukan seperti membuat user, grup, folder dan file. Pertama login dulu sebagai super user atau root.  
 
 ![Screenshot_1](https://user-images.githubusercontent.com/78801234/109171537-76730480-77b4-11eb-8d92-eb1f15ca5aad.jpg)  
 
@@ -179,10 +181,10 @@ Lakukan pada setiap folder yang telah dibuat.
 
 ![Screenshot_38](https://user-images.githubusercontent.com/78801234/109373054-555b0280-78df-11eb-8591-12b81f0e2818.jpg)
 
-3. Pindah kefolder yang telah diubah permission nya kemudian masuk sebagai salah user di group yang berbeda atau other dan buka salah satu file didalamnya.  
+3. Pindah kefolder yang telah diubah permission nya kemudian masuk sebagai salah satu user di group yang berbeda atau other dan buka salah satu file didalamnya.  
 
 ![Screenshot_39](https://user-images.githubusercontent.com/78801234/109373055-55f39900-78df-11eb-9502-b6770f2f6c37.jpg)
 
-4. Maka akan ada _error permission denied _karena user yang diluar grup tidak menndapat aksen raed, write dan execute.  
+4. Maka akan ada _error permission denied_ karena user yang berada diluar grup tidak mendapatkan akses raed, write dan execute.  
 
 ![Screenshot_40](https://user-images.githubusercontent.com/78801234/109373058-55f39900-78df-11eb-8ada-711fa74722b7.jpg)
