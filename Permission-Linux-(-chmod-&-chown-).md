@@ -10,7 +10,7 @@
 
 Setiap file dan folder mempunyai kepemilikan yaitu owner dan group. Sedangkan others digunakan untuk user yang tidak menjadi pemilik serta tidak di dalam group yang sama. Semua file yang ada di dalam Linux mempunyai tiga tipe user
 
-* user = Semua user yang membuat dan memiliki file/direktori.
+* owner/user = Semua user yang membuat dan memiliki file/direktori.
 * group = Semua user merupakan anggota dari group yang sama.
 * others = Semua user lain di dalam sistem yang bukan owner atau member dari sebuah group.
 
